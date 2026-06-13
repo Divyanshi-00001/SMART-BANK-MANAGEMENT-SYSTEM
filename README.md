@@ -6,7 +6,7 @@ This project allows users to create bank accounts, securely log in, deposit and 
 
 ---
 
-## 🚀 Features
+## Features
 
 ### User Features
 
@@ -39,7 +39,7 @@ This project allows users to create bank accounts, securely log in, deposit and 
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 * Python 3.11+
 * Streamlit
@@ -50,7 +50,7 @@ This project allows users to create bank accounts, securely log in, deposit and 
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Bank_Management_System/
@@ -63,7 +63,7 @@ Bank_Management_System/
 
 ---
 
-## ⚙ Installation
+## Installation
 
 ### 1. Clone the Repository
 
@@ -100,7 +100,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶ Running the Application
+## Running the Application
 
 ```bash
 streamlit run app.py
@@ -110,7 +110,7 @@ The application will open automatically in your browser.
 
 ---
 
-## 👤 User Workflow
+## User Workflow
 
 1. Register a new account.
 2. Receive a unique Account Number.
@@ -122,7 +122,7 @@ The application will open automatically in your browser.
 
 ---
 
-## 🛡 Admin Workflow
+## Admin Workflow
 
 1. Create an account with Admin privileges.
 2. Log in using Account Number and PIN.
@@ -132,7 +132,7 @@ The application will open automatically in your browser.
 
 ---
 
-## 📊 Future Enhancements
+## Future Enhancements
 
 * PDF Bank Statements
 * Email Notifications
@@ -145,7 +145,7 @@ The application will open automatically in your browser.
 
 ---
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 This project demonstrates:
 
@@ -158,7 +158,7 @@ This project demonstrates:
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Divyanshi Agarwal**
 
